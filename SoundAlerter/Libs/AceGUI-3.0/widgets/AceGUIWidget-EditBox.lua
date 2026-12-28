@@ -74,8 +74,13 @@ do
 			self:Fire("OnEnterPressed",info)
 			ClearCursor()
 		elseif type == "spell" then
-			local name, rank = GetSpellName(id, info)
-			if rank and rank:match("%d") then
+			local name, rank
+			if GetSpellName then
+				name, rank = GetSpellName(id, info)
+			else
+				name, rank = GetSpellInfo(id)
+			end
+			if name and rank and rank:match("%d") then
 				name = name.."("..rank..")"
 			end
 			self:SetText(name)
