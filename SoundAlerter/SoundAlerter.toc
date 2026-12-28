@@ -4,6 +4,7 @@
 ## Author: Trolololol, Abatorlos of Spinebreaker, Duskashes, Superk, Enhanced by Cortes, Qblolz (Sirus Reborn adaptation)
 ## SavedVariables: SoundAlerterDB
 ## Version: 1.0.2-sirus
+## X-Sirus-Update: https://github.com/Qblolz/SoundAlerter/tree/sirus_reborn/SoundAlerter
 
 SoundAlerter.xml
 Locales\locales.xml
